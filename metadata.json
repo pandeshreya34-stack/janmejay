@@ -1,0 +1,6 @@
+{
+  "name": "FlowCampus",
+  "description": "Smart campus congestion prediction, facility explorer, digital queue management, and resource optimization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
